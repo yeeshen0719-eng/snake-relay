@@ -1,0 +1,18 @@
+{
+ "events": [
+  {
+   "from": "2026-12-31",
+   "to": "2027-01-03",
+   "en": "New Year: +1 snake food per new level!",
+   "zh": "元旦快乐：新关卡多送 1 份养料！",
+   "food": 1
+  },
+  {
+   "from": "2027-02-06",
+   "to": "2027-02-12",
+   "en": "Lunar New Year: +1 snake food per new level!",
+   "zh": "新年快乐：新关卡多送 1 份养料！",
+   "food": 1
+  }
+ ]
+}
